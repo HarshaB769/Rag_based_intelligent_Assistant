@@ -1,0 +1,12 @@
+
+# Python documentation
+https://docs.python.org/3/tutorial/
+
+# Docker documentation
+https://docs.docker.com/get-started/
+
+# Kubernetes documentation
+https://kubernetes.io/docs/concepts/
+
+# AWS EKS documentation
+https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html
